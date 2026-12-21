@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --rf-bg: #080808;
+  --rf-surface: #191919;
+  --rf-surface-alt: #0d0d0d;
+  --rf-crimson: #d62828;
+  --rf-gold: #ffc928;
+  --rf-text: #ffffff;
+  --rf-muted: #d4d4d4;
+}
+
+@theme {
+  --color-obsidian: var(--rf-bg);
+  --color-charcoal: var(--rf-surface);
+  --color-surfacealt: var(--rf-surface-alt);
+  --color-crimson: var(--rf-crimson);
+  --color-gold: var(--rf-gold);
+  --color-ink: var(--rf-text);
+  --color-inkmuted: var(--rf-muted);
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--rf-bg);
+    color: var(--rf-text);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--rf-bg);
+    color: var(--rf-text);
+    overflow-x: clip;
+  }
+
+  section[id] {
+    scroll-margin-top: 108px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

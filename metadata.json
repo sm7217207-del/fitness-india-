@@ -1,0 +1,6 @@
+{
+  "name": "Royal Fitness — Dhanbad",
+  "description": "Royal Fitness gym at City Centre, Dhanbad, Jharkhand. Open 7 days a week from 5:00 AM to 10:00 PM. Annual memberships starting from ₹25,000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
